@@ -8,7 +8,8 @@ I build AI agents and data tools that people actually use at work, and I sit wit
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kornelia-buszka)
 [![YouTube](https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@kornelia_buszka)
-<img alt="Open to AI deployment, FDE and data roles in 2027" src="https://img.shields.io/badge/Open%20to-AI%20deployment%20%7C%20FDE%20%7C%20Data%20roles%202027-7C3AED?style=for-the-badge" />
+
+🟣 **Open to:** AI deployment · Forward deployed engineering · Data roles · from June 2027 (US or EU)
 
 </div>
 
